@@ -3,6 +3,7 @@ from .views import ProductoAPIView
 from .views_auth import RegistroAPIView, LoginAPIView
 from .views_perfil import PerfilImagenAPIView
 from .solicitudes_views import SolicitudAPIView
+from .views_chat import ChatHistorialAPIView
 
 urlpatterns = [
     # autenticación
@@ -16,4 +17,5 @@ urlpatterns = [
     # perfil
     path('perfil/foto/', PerfilImagenAPIView.as_view(), name='api_perfil_foto'),
     path('solicitudes/', SolicitudAPIView.as_view(), name='solicitudes'),
+    path('chat/historial/', ChatHistorialAPIView.as_view(), name='api_chat_historial'),
 ]
